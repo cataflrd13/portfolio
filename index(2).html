@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio profesional de Catalina Flores. Data Engineering, Analytics y Software Development.">
+<title>Catalina Flores | Portfolio</title>
+
+<style>
+:root{
+  --bg:#fcf9fa;
+  --pink:#b76e89;
+  --soft:#f5e4eb;
+  --ink:#29232c;
+  --muted:#79717e;
+  --white:#ffffff;
+  --line:#ebdfe5;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+.container{
+  width:90%;
+  max-width:1120px;
+  margin:auto;
+}
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:rgba(252,249,250,.96);
+  border-bottom:1px solid var(--line);
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  padding:18px 0;
+  gap:15px;
+}
+.logo{
+  font-family:Georgia,serif;
+  font-size:32px;
+  font-weight:bold;
+  color:var(--pink);
+}
+.links{
+  display:flex;
+  gap:22px;
+  font-size:14px;
+}
+.hero{
+  padding:100px 0;
+  background:radial-gradient(
+    ellipse at top right,#f1d8e5,transparent 65%
+  );
+}
+.eyebrow{
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--pink);
+}
+h1,h2,h3{line-height:1.2}
+h1{
+  font-family:Georgia,serif;
+  font-size:clamp(48px,8vw,90px);
+  margin:20px 0;
+  letter-spacing:-3px;
+}
+h1 span{color:var(--pink)}
+h2{
+  font-family:Georgia,serif;
+  font-size:clamp(32px,5vw,48px);
+}
+h3{font-size:24px}
+.subtitle{
+  font-size:22px;
+  color:var(--pink);
+}
+.description{
+  max-width:680px;
+  color:var(--muted);
+}
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+.btn{
+  display:inline-block;
+  padding:12px 24px;
+  border-radius:8px;
+  background:var(--pink);
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+}
+.btn:hover{opacity:.85}
+.btn.secondary{
+  background:transparent;
+  border:1px solid var(--pink);
+  color:var(--pink);
+}
+section{
+  padding:70px 0;
+  scroll-margin-top:80px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:25px;
+}
+.card{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 8px 30px #44233408;
+}
+.card:hover{
+  box-shadow:0 12px 35px #44233415;
+}
+.preview{
+  min-height:230px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+}
+.wedding{
+  background:#f3e2de;
+  color:#986677;
+}
+.data{
+  background:#292738;
+  color:#f4d9e8;
+}
+.preview-title{
+  font-family:Georgia,serif;
+  font-size:36px;
+}
+.preview small{
+  letter-spacing:3px;
+  font-size:11px;
+}
+.card-body{padding:28px}
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:20px 0;
+}
+.tag{
+  padding:6px 12px;
+  border-radius:20px;
+  background:var(--soft);
+  color:#805269;
+  font-size:12px;
+}
+.about,.contact{
+  background:var(--soft);
+}
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.skill{
+  background:white;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:15px 22px;
+}
+.pipeline{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px;
+  margin-top:18px;
+}
+.pipeline span{
+  border:1px solid #ab92aa;
+  padding:8px 12px;
+  border-radius:6px;
+  font-size:12px;
+}
+footer{
+  padding:30px;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
+@media(max-width:700px){
+  .grid{grid-template-columns:1fr}
+  .hero{padding:65px 0}
+  .links{gap:12px;font-size:12px}
+  section{padding:45px 0}
+  h1{letter-spacing:-1px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <a class="logo" href="#">CF.</a>
+    <div class="links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Skills</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">
+      Portfolio profesional · Argentina
+    </div>
+
+    <h1>Catalina<br>Flores<span>.</span></h1>
+
+    <div class="subtitle">
+      Data Engineering &amp; Software Development
+    </div>
+
+    <p class="description">
+      Transformando datos en soluciones y desarrollando
+      herramientas digitales que resuelven problemas reales.
+      Me interesa la tecnología, la automatización
+      y la mejora continua de procesos.
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="#proyectos">
+        Explorar proyectos →
+      </a>
+      <a class="btn secondary"
+         href="https://github.com/cataflrd13"
+         target="_blank" rel="noopener">
+        GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi" class="about">
+  <div class="container">
+    <div class="eyebrow">01 / Sobre mí</div>
+    <h2>Curiosidad, datos y tecnología.</h2>
+
+    <p class="description">
+      Soy estudiante de Programación y cuento con
+      formación en Data Engineering en la Universidad
+      Tecnológica Nacional. Tengo experiencia en análisis
+      de información, gestión operativa, automatización
+      de reportes y resolución de problemas.
+    </p>
+
+    <p class="description">
+      Busco seguir desarrollándome profesionalmente
+      en proyectos tecnológicos que integren datos,
+      desarrollo de software e innovación.
+    </p>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="container">
+    <div class="eyebrow">02 / Mi trabajo</div>
+    <h2>Proyectos destacados.</h2>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="preview wedding">
+          <div class="preview-title">entre nos</div>
+          <small>BODAS &amp; MOMENTOS</small>
+          <div style="font-size:35px;margin-top:12px">♡</div>
+        </div>
+
+        <div class="card-body">
+          <div class="eyebrow">Full Stack Development</div>
+          <h3>Entre Nos</h3>
+
+          <p>
+            Plataforma web gratuita para la planificación
+            integral de bodas, con autenticación de usuarios,
+            invitaciones digitales personalizables, gestión
+            de invitados, presupuesto y organización de mesas.
+          </p>
+
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Supabase</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Vercel</span>
+          </div>
+
+          <div class="actions">
+            <a class="btn"
+               href="https://entrenos-omega.vercel.app/"
+               target="_blank" rel="noopener">
+              Ver proyecto ↗
+            </a>
+            <a class="btn secondary"
+               href="https://github.com/cataflrd13/Entrenos"
+               target="_blank" rel="noopener">
+              Código fuente
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+
+  <div class="preview data">
+    <div class="preview-title">Citi Bike</div>
+    <small>NYC DATA PIPELINE</small>
+
+    <div class="pipeline">
+      <span>API</span>
+      <span>Bronze</span>
+      <span>Silver</span>
+      <span>Gold</span>
+    </div>
+  </div>
+
+  <div class="card-body">
+
+    <div class="eyebrow">Data Engineering · UTN</div>
+
+    <h3>Citi Bike Data Pipeline</h3>
+
+    <p>
+      Trabajo final integrador de ingeniería de datos.
+      Pipeline de extracción, almacenamiento y transformación
+      de información pública sobre la disponibilidad
+      de bicicletas en Nueva York.
+    </p>
+
+    <p>
+      Implementación de arquitectura Medallion con capas
+      Bronze, Silver y Gold, procesamiento de datos
+      e indicadores de disponibilidad horaria.
+    </p>
+
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">Pandas</span>
+      <span class="tag">PyArrow</span>
+      <span class="tag">Delta Lake</span>
+      <span class="tag">REST API</span>
+      <span class="tag">ETL</span>
+    </div>
+
+    <div class="actions">
+
+      <a class="btn"
+         href="https://github.com/cataflrd13/citibike-data-engineering">
+        Ver proyecto ↗
+      </a>
+
+      <a class="btn secondary" href="https://github.com/cataflrd13/citibike-data-engineering/blob/main/CatalinaFlores_TrabajoIntegrador.ipynb">Ver notebook</a>
+
+      <a class="btn secondary"
+         href="https://colab.research.google.com/github/cataflrd13/citibike-data-engineering/blob/main/CatalinaFlores_TrabajoIntegrador.ipynb">
+        Ejecutar en Google Colab ↗
+      </a>
+
+      <a class="btn secondary" href="#citibike">
+        Detalles técnicos ↓
+      </a>
+
+    </div>
+
+  </div>
+
+</article>
+
+    </div>
+  </div>
+</section>
+
+<section id="citibike" class="about">
+  <div class="container">
+    <div class="eyebrow">Caso de estudio · Data Engineering</div>
+    <h2>De datos crudos a indicadores.</h2>
+
+    <div class="grid">
+      <div>
+        <h3>Extracción</h3>
+        <p>
+          Consumo de la API pública GBFS de Citi Bike
+          para obtener información de estaciones
+          y registros de disponibilidad.
+        </p>
+      </div>
+
+      <div>
+        <h3>Bronze Layer</h3>
+        <p>
+          Almacenamiento de datos originales en Delta Lake
+          mediante cargas completas e incrementales.
+        </p>
+      </div>
+
+      <div>
+        <h3>Silver Layer</h3>
+        <p>
+          Limpieza, normalización, transformación
+          y enriquecimiento de los registros.
+        </p>
+      </div>
+
+      <div>
+        <h3>Gold Layer</h3>
+        <p>
+          Generación de indicadores agregados
+          de disponibilidad de bicicletas por hora UTC.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="habilidades">
+  <div class="container">
+    <div class="eyebrow">03 / Technical Skills</div>
+    <h2>Mi stack tecnológico.</h2>
+
+    <h3>Data Engineering &amp; Analytics</h3>
+
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Pandas</span>
+      <span class="skill">Delta Lake</span>
+      <span class="skill">ETL</span>
+      <span class="skill">Power BI</span>
+      <span class="skill">Excel avanzado</span>
+      <span class="skill">Google Colab</span>
+    </div>
+
+    <h3>Software Development</h3>
+
+    <div class="skills">
+      <span class="skill">HTML5</span>
+      <span class="skill">CSS3</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">PostgreSQL</span>
+      <span class="skill">SQL Server</span>
+      <span class="skill">Supabase</span>
+      <span class="skill">GitHub</span>
+      <span class="skill">Vercel</span>
+      <span class="skill">REST APIs</span>
+    </div>
+
+    <h3>Formación</h3>
+
+    <div class="card">
+      <div class="card-body">
+        <div class="eyebrow">Universidad Tecnológica Nacional</div>
+        <h3>Data Engineering</h3>
+        <p>Finalizado · Diciembre 2026</p>
+
+        <hr style="border:0;border-top:1px solid #ebdfe5">
+
+        <h3>Tecnicatura en Programación</h3>
+        <p>2025 – Actualidad</p>
+      </div>
+    </div>
+
+    <h3>Idiomas</h3>
+    <div class="skills">
+      <span class="skill">Español · Nativo</span>
+      <span class="skill">Inglés · C1</span>
+      <span class="skill">Portugués · Intermedio</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="container">
+    <div class="eyebrow">04 / Let's connect</div>
+    <h2>Construyamos algo juntos.</h2>
+
+    <p class="description">
+      Abierta a oportunidades profesionales
+      en Data Engineering, Data Analytics,
+      Business Intelligence y desarrollo de software.
+    </p>
+
+    <div class="actions">
+      <a class="btn"
+         href="https://github.com/cataflrd13"
+         target="_blank" rel="noopener">
+        Mi perfil de GitHub ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Catalina Flores · Portfolio v1.1 · Diseñado y desarrollado con ♡
+</footer>
+
+</body>
+</html>
